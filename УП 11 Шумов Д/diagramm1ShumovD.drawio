@@ -1,0 +1,448 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="Страница — 1" id="uRJx92BvxvLbPAWxm8WK">
+    <mxGraphModel dx="2239" dy="833" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-4" value="Университет" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="150" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-7" value="Научный руководитель" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="420" y="360" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-11" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="240" as="sourcePoint" />
+            <mxPoint x="380" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-12" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="240" as="sourcePoint" />
+            <mxPoint x="840" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-13" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="449.65999999999997" y="240" as="sourcePoint" />
+            <mxPoint x="449.65999999999997" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-14" value="Кафедра" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="390" y="280" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-15" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="460" as="sourcePoint" />
+            <mxPoint x="400" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-18" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="384.76" as="sourcePoint" />
+            <mxPoint x="420" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-28" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="640" y="240" width="151" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-20" value="" style="endArrow=classic;html=1;rounded=0;" parent="M8rmFbxadNYSdFrnC9h5-28" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="45.99999999999994" as="sourcePoint" />
+            <mxPoint x="45.99999999999994" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-22" value="Студенты" style="rounded=0;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-28" vertex="1">
+          <mxGeometry y="40" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-29" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="140" y="240" width="175" height="385" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-30" value="Администратор системы" style="rounded=0;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-29" vertex="1">
+          <mxGeometry x="31" y="120" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-31" value="Менеджер по научной работе" style="rounded=0;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-29" vertex="1">
+          <mxGeometry x="31" y="190" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-32" value="" style="endArrow=classic;html=1;rounded=0;" parent="M8rmFbxadNYSdFrnC9h5-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="45.99999999999994" as="sourcePoint" />
+            <mxPoint x="45.99999999999994" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-33" value="Деканат" style="rounded=0;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-29" vertex="1">
+          <mxGeometry y="40" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-34" value="" style="endArrow=none;html=1;rounded=0;" parent="M8rmFbxadNYSdFrnC9h5-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="240" as="sourcePoint" />
+            <mxPoint x="10" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-35" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="M8rmFbxadNYSdFrnC9h5-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="144.76" as="sourcePoint" />
+            <mxPoint x="30" y="145" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-36" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="M8rmFbxadNYSdFrnC9h5-29" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="214.76" as="sourcePoint" />
+            <mxPoint x="30" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-47" value="Формирование списка студентов с их научными направлениями" style="ellipse;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-29" vertex="1">
+          <mxGeometry x="16" y="305" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-36" value="ФИО" style="ellipse;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-29" vertex="1">
+          <mxGeometry x="65" y="250" width="55" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-38" value="Курс" style="ellipse;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-29" vertex="1">
+          <mxGeometry x="120" y="265" width="55" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-58" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0.283;exitY=0.063;exitDx=0;exitDy=0;exitPerimeter=0;" parent="M8rmFbxadNYSdFrnC9h5-29" source="y4tqtyVmq3C6z_Qmgf8J-47" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint y="310" as="sourcePoint" />
+            <mxPoint x="30" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-59" value="Кафедра" style="ellipse;whiteSpace=wrap;html=1;" parent="M8rmFbxadNYSdFrnC9h5-29" vertex="1">
+          <mxGeometry y="250" width="55" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="M8rmFbxadNYSdFrnC9h5-43" value="Студент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="500" y="930" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-40" value="Рассмотрение, утверждение или отклонение научного направления" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="1480" width="145" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-42" value="Контроль и руководство" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="1830" width="145" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-43" value="Мониторинг научной деятельности и формирование отчета на уровне кафедры" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="1920" width="145" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-44" value="формирование сводной отчетности и аналитики по факульету/университету" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="2010" width="145" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-46" value="Регистрация и заявление научного направления" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="1350" width="145" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-47" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-320" y="2100" as="sourcePoint" />
+            <mxPoint x="-320" y="1300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-48" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-320" y="1514.62" as="sourcePoint" />
+            <mxPoint x="-270" y="1515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-49" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-320" y="1864.62" as="sourcePoint" />
+            <mxPoint x="-270" y="1865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-50" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-320" y="1960" as="sourcePoint" />
+            <mxPoint x="-270" y="1960.38" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rS4BNXFFhKR-XiSElfjf-51" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-320" y="2044.62" as="sourcePoint" />
+            <mxPoint x="-270" y="2045" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-1" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-20" y="240" as="sourcePoint" />
+            <mxPoint x="80" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-11" value="Формирование своих научных направлений" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="455" y="820" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-12" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="M8rmFbxadNYSdFrnC9h5-43" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="920" as="sourcePoint" />
+            <mxPoint x="510" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-25" value="Администратор системы" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="-60" y="770" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-26" value="Научный руководитель" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="250" y="660" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-28" value="Менеджер по научной работе" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="90" y="930" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-30" value="Просмотр списка направлений студентов" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="340" y="640" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-31" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="y4tqtyVmq3C6z_Qmgf8J-30" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="270" y="690" as="sourcePoint" />
+            <mxPoint x="320" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-32" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="640" as="sourcePoint" />
+            <mxPoint x="450" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-33" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="450" y="660" as="sourcePoint" />
+            <mxPoint x="510" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-34" value="Отклонение темы" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="424" y="540" width="86" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-35" value="Утверждение темы" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="507" y="630" width="83" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-37" value="Группа" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="314" y="530" width="55" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-39" value="Научное направление" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="291.5" y="585" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-40" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-36" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="124" y="545" as="sourcePoint" />
+            <mxPoint x="235" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-41" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0.165;exitY=0.962;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-38" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="149" y="515" as="sourcePoint" />
+            <mxPoint x="235" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-42" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.832;entryY=0.082;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-37" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="159" y="525" as="sourcePoint" />
+            <mxPoint x="268.86400000000003" y="559.9199999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-43" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.994;entryY=0.345;entryDx=0;entryDy=0;exitX=0.038;exitY=0.599;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-39" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="169" y="535" as="sourcePoint" />
+            <mxPoint x="285.3880000000004" y="575.6999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-44" value="Просмотр студентом отзыва по своему научному направлению" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="860" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-45" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="490" y="950" as="sourcePoint" />
+            <mxPoint x="400" y="930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-46" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-26" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="650" as="sourcePoint" />
+            <mxPoint x="210" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-48" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="660" as="sourcePoint" />
+            <mxPoint x="170" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-49" value="Передача списка администратору системы" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="650" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-50" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="y4tqtyVmq3C6z_Qmgf8J-49" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-20" y="790" as="sourcePoint" />
+            <mxPoint x="30" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-51" value="Заведующий кафедрой" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="180" y="820" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-52" value="Заведующий кафедрой" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="420" y="420" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-53" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="444.76" as="sourcePoint" />
+            <mxPoint x="420" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-54" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="490" y="730" as="sourcePoint" />
+            <mxPoint x="540" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-55" value="" style="endArrow=none;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="710" as="sourcePoint" />
+            <mxPoint x="480" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-56" value="Написание отзыва по теме" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="400" y="700" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-57" value="" style="endArrow=none;html=1;rounded=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-44" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="390" y="810" as="sourcePoint" />
+            <mxPoint x="440" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-60" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-50" y="760" as="sourcePoint" />
+            <mxPoint x="-80" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-61" value="Заполнение данных в систему" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-125" y="640" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-62" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-70" y="790" as="sourcePoint" />
+            <mxPoint x="-150" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-63" value="Управление данными в системе" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-240" y="720" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-64" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-200" y="720" as="sourcePoint" />
+            <mxPoint x="-220" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-65" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.058;exitY=0.268;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-63" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-380" y="750" as="sourcePoint" />
+            <mxPoint x="-330" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-66" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.028;exitY=0.659;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-63" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-410" y="810" as="sourcePoint" />
+            <mxPoint x="-360" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-67" value="Добавление" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-440" y="720" width="77" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-68" value="Редактирование" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-397" y="650" width="77" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-69" value="Удаление" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-270" y="600" width="77" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-70" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-90" y="820" as="sourcePoint" />
+            <mxPoint x="-210" y="860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-71" value="Назначение ролей пользователям системы" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-320" y="840" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-72" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="950" as="sourcePoint" />
+            <mxPoint y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-73" value="Формирование отчета по факультету" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-110" y="900" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-75" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="580" as="sourcePoint" />
+            <mxPoint x="130" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-76" value="Факультет" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="525" width="55" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-77" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="960" as="sourcePoint" />
+            <mxPoint x="-10" y="1010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-78" value="Просмотр статистики по научным направлениям" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-105" y="990" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-79" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="y4tqtyVmq3C6z_Qmgf8J-51" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="70" y="860" as="sourcePoint" />
+            <mxPoint x="120" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-80" value="Сформировать отчет по кафедре" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="64.5" y="750" width="81" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-81" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210" y="840" as="sourcePoint" />
+            <mxPoint x="260" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y4tqtyVmq3C6z_Qmgf8J-82" value="Просмотр тем студентов кафедры" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="760" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-2" value="Работа системы" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-320" y="1240" width="145" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-5" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-320" y="1384.5" as="sourcePoint" />
+            <mxPoint x="-270" y="1384.88" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-6" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-270" y="1820" as="sourcePoint" />
+            <mxPoint x="-270" y="1550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-7" value="Получение научного направления от студента" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-250" y="1570" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-8" value="Рассмотрение и проверка пригодности направления" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-250" y="1660" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-9" value="Принятие решения о утверждении или отклоении&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-250" y="1750" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-10" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-270" y="1689.81" as="sourcePoint" />
+            <mxPoint x="-250" y="1689.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-11" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-270" y="1599.81" as="sourcePoint" />
+            <mxPoint x="-250" y="1599.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dgv9hUurtPGm6drBjlK8-12" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-270" y="1779.86" as="sourcePoint" />
+            <mxPoint x="-250" y="1779.86" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
